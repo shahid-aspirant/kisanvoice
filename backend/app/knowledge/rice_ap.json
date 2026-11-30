@@ -1,0 +1,50 @@
+{
+  "_readme": "SEED NOTES ONLY. verified=false means these are generic placeholders written by the developer, NOT reviewed ICAR/ANGRAU/KVK content. Replace/extend with real, cited material and set verified=true only after expert review. Entries deliberately contain no pesticide names or dosages.",
+  "entries": [
+    {
+      "id": "rice-yellowing-general",
+      "title": "Yellowing of rice leaves - general possibilities",
+      "keywords": ["yellow", "yellowing", "pale", "పసుపు", "పచ్చదనం"],
+      "text_en": "Yellow rice leaves can have several causes, such as nutrient shortage, standing or very dry water conditions, disease, or pests. Which leaves turn yellow (older lower leaves or young top leaves), the crop age and how widely it is spread help narrow it down. A field visit by an expert is needed for a firm diagnosis.",
+      "text_te": "వరి ఆకులు పసుపు రంగులోకి మారడానికి పోషకాల లోపం, నీరు ఎక్కువగా నిలవడం లేదా పూర్తిగా ఎండిపోవడం, తెగుళ్లు లేదా పురుగులు వంటి అనేక కారణాలు ఉండవచ్చు. కింది ఆకులా పై ఆకులా, పంట వయసు, ఎంత విస్తీర్ణంలో ఉంది అనేవి తెలుసుకుంటే కారణం తగ్గించవచ్చు. ఖచ్చితంగా తెలుసుకోవాలంటే నిపుణుడు పొలాన్ని చూడాలి.",
+      "source": "PLACEHOLDER - replace with an ANGRAU/ICAR reference",
+      "verified": false
+    },
+    {
+      "id": "rice-leaf-spots-general",
+      "title": "Leaf spots on rice - general",
+      "keywords": ["spot", "spots", "lesion", "blast", "మచ్చ", "మచ్చలు"],
+      "text_en": "Leaf spots on rice can be caused by fungi or bacteria, and the shape, colour and spread of the spots, plus recent weather, matter for identification. Spraying without knowing the cause can waste money and harm the crop or environment. Ask the local agriculture officer or KVK to examine a fresh affected leaf.",
+      "text_te": "వరి ఆకులపై మచ్చలు శిలీంధ్రాలు లేదా బ్యాక్టీరియా వల్ల రావచ్చు. మచ్చల ఆకారం, రంగు, వ్యాప్తి, ఇటీవలి వాతావరణం గుర్తించడానికి ముఖ్యం. కారణం తెలియకుండా మందులు చల్లడం వల్ల డబ్బు వృథా కావచ్చు, పంటకు లేదా పర్యావరణానికి హాని కూడా కావచ్చు. స్థానిక వ్యవసాయ అధికారి లేదా KVK కు తాజా ప్రభావిత ఆకును చూపించండి.",
+      "source": "PLACEHOLDER - replace with an ANGRAU/ICAR reference",
+      "verified": false
+    },
+    {
+      "id": "rice-water-general",
+      "title": "Water management - general",
+      "keywords": ["water", "irrigation", "flood", "drought", "నీరు", "నీటి", "నీళ్లు"],
+      "text_en": "Water needs of paddy change with the crop stage. Long periods of standing water or of complete drying can both stress the plants. Local guidance on suitable water management for the variety and season should come from ANGRAU or the local KVK.",
+      "text_te": "వరికి నీటి అవసరం పంట దశను బట్టి మారుతుంది. చాలా రోజులు నీరు నిలవడం లేదా పూర్తిగా ఎండిపోవడం రెండూ మొక్కలకు ఒత్తిడి కలిగిస్తాయి. రకం, సీజన్‌కు తగిన నీటి నిర్వహణపై ANGRAU లేదా స్థానిక KVK సలహా తీసుకోవాలి.",
+      "source": "PLACEHOLDER - replace with an ANGRAU/ICAR reference",
+      "verified": false
+    },
+    {
+      "id": "rice-pests-general",
+      "title": "Pest-related symptoms - general",
+      "keywords": ["pest", "insect", "worm", "hopper", "bug", "holes", "పురుగు", "పురుగులు", "తెగులు", "తెగుళ్లు"],
+      "text_en": "Signs such as chewed leaves, drying patches, or insects visible on the plants may point to pests. Note where the damage starts, what insect (if any) is seen and at what time of day. Identification by an expert should come before choosing any control method.",
+      "text_te": "ఆకులు కొరికినట్లు ఉండటం, పొలంలో ఎండిన మడులు, మొక్కలపై పురుగులు కనిపించడం వంటివి పురుగుల సమస్యను సూచించవచ్చు. నష్టం ఎక్కడ మొదలైంది, ఏ పురుగు కనిపిస్తోంది, ఏ సమయంలో అనేది గమనించండి. నివారణ పద్ధతి ఎంచుకునే ముందు నిపుణుడు పురుగును గుర్తించాలి.",
+      "source": "PLACEHOLDER - replace with an ANGRAU/ICAR reference",
+      "verified": false
+    },
+    {
+      "id": "when-to-escalate",
+      "title": "When to contact a local expert",
+      "keywords": ["spray", "pesticide", "fertilizer", "fertiliser", "dose", "medicine", "urea", "మందు", "మందులు", "ఎరువు", "డోసు", "పిచికారీ"],
+      "text_en": "For any pesticide, fertilizer or dosage decision, the farmer should consult the local agriculture officer, Rythu Bharosa Kendram (RBK) or Krishi Vigyan Kendra (KVK), who can see the field and follow current recommendations.",
+      "text_te": "ఏ పురుగుమందు, ఎరువు లేదా మోతాదు నిర్ణయానికైనా స్థానిక వ్యవసాయ అధికారి, రైతు భరోసా కేంద్రం (RBK) లేదా కృషి విజ్ఞాన కేంద్రం (KVK) ను సంప్రదించాలి. వారు పొలాన్ని చూసి ప్రస్తుత సిఫార్సుల ప్రకారం సలహా ఇస్తారు.",
+      "source": "PLACEHOLDER - replace with an ANGRAU/ICAR reference",
+      "verified": false
+    }
+  ]
+}

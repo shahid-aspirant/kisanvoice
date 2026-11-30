@@ -1,0 +1,61 @@
+{
+  "_readme": "Scripted sample conversations. Telugu text was drafted by the developer and should be reviewed by a native Telugu speaker before public use.",
+  "suggestions": {
+    "en": ["My rice leaves are turning yellow", "There are brown spots on my paddy leaves", "How should I manage water in my paddy field?"],
+    "te": ["నా వరి ఆకులు పసుపు రంగులోకి మారుతున్నాయి", "వరి ఆకులపై గోధుమ రంగు మచ్చలు ఉన్నాయి", "వరి పొలంలో నీటిని ఎలా నిర్వహించాలి?"]
+  },
+  "default": {
+    "en": ["Hello! Please tell me what problem you see in your rice crop, for example yellow leaves, spots, insects or water trouble."],
+    "te": ["నమస్కారం! మీ వరి పంటలో ఏ సమస్య కనిపిస్తోందో చెప్పండి. ఉదాహరణకు ఆకులు పసుపు రంగులోకి మారడం, మచ్చలు, పురుగులు లేదా నీటి సమస్య."]
+  },
+  "scenarios": [
+    {
+      "id": "yellow_leaves",
+      "keywords": ["yellow", "yellowing", "పసుపు"],
+      "steps": {
+        "en": [
+          "I'm sorry to hear that. To understand better, could you tell me how many days old the crop is, whether the lower or the upper leaves are turning yellow, and whether it is only a few plants or the whole field?",
+          "From what you describe, this could be a nutrient shortage or a water management problem, but I cannot be sure from here. Please check whether water has been standing for many days and whether there are spots on the leaves. I won't suggest fertilizer or spray amounts here; please ask your local RBK or KVK officer.",
+          "If it keeps getting worse, take a fresh affected leaf to your RBK or KVK officer. Tell me if you would like to ask about anything else."
+        ],
+        "te": [
+          "అయ్యో, అర్థమైంది. సరిగ్గా సలహా ఇవ్వడానికి కొన్ని విషయాలు చెప్పండి. పంట నాటి ఎన్ని రోజులైంది? పసుపు రంగు కింది ఆకులలోనా లేక పై ఆకులలోనా? కొన్ని మొక్కలకేనా లేక పొలం అంతటా ఉందా?",
+          "మీరు చెప్పిన వివరాలను బట్టి ఇది పోషకాల లోపం లేదా నీటి నిర్వహణ సమస్య కావచ్చు, కానీ ఇక్కడి నుంచి ఖచ్చితంగా చెప్పలేను. పొలంలో నీరు చాలా రోజులు నిలిచిందా, ఆకులపై మచ్చలు ఉన్నాయా అని చూడండి. ఎరువులు లేదా మందుల మోతాదు నేను ఇక్కడ చెప్పను; దయచేసి మీ RBK లేదా KVK అధికారిని అడగండి.",
+          "సమస్య పెరుగుతుంటే, తాజాగా ప్రభావితమైన ఒక ఆకును మీ RBK లేదా KVK అధికారికి చూపించండి. ఇంకేమైనా అడగాలంటే చెప్పండి."
+        ]
+      }
+    },
+    {
+      "id": "leaf_spots",
+      "keywords": ["spot", "spots", "lesion", "మచ్చ"],
+      "steps": {
+        "en": [
+          "Thank you for telling me. What do the spots look like: round, eye-shaped, or long and brown? Has there been rain or cloudy weather recently, and what stage is the crop in?",
+          "Leaf spots can be caused by fungi or bacteria, but I cannot tell which without seeing the plant. Please do not spray anything just on a guess. Your local RBK or KVK officer can examine a fresh leaf and advise you.",
+          "If the spots are spreading fast, please meet the officer soon. Ask me anything else you need."
+        ],
+        "te": [
+          "చెప్పినందుకు ధన్యవాదాలు. మచ్చలు ఎలా ఉన్నాయి: గుండ్రంగానా, కంటి ఆకారంలోనా, లేక పొడవుగా గోధుమ రంగులోనా? ఇటీవల వర్షం లేదా మబ్బు వాతావరణం ఉందా? పంట ఏ దశలో ఉంది?",
+          "ఆకు మచ్చలు శిలీంధ్రం లేదా బ్యాక్టీరియా వల్ల రావచ్చు, కానీ మొక్కను చూడకుండా ఏదో చెప్పలేను. ఊహించి ఏ మందూ చల్లకండి. మీ RBK లేదా KVK అధికారి తాజా ఆకును పరిశీలించి సలహా ఇస్తారు.",
+          "మచ్చలు వేగంగా పెరుగుతుంటే త్వరగా అధికారిని కలవండి. ఇంకేమైనా అడగాలంటే చెప్పండి."
+        ]
+      }
+    },
+    {
+      "id": "water",
+      "keywords": ["water", "irrigation", "నీరు", "నీటి", "నీళ్లు"],
+      "steps": {
+        "en": [
+          "Happy to help with water. What stage is the crop in, is there standing water in the field right now or is it dry, and for how many days has it been like this?",
+          "Water needs change with the crop stage. Very long standing water or complete drying can both stress the plants. For the right water management for your variety and season, please check with ANGRAU or your local KVK.",
+          "Let me know if you want to talk about another problem in your crop."
+        ],
+        "te": [
+          "నీటి విషయంలో సహాయం చేస్తాను. పంట ఏ దశలో ఉంది? పొలంలో ఇప్పుడు నీరు నిలిచి ఉందా లేక ఎండిపోయిందా? ఎన్ని రోజులుగా ఇలా ఉంది?",
+          "పంట దశను బట్టి నీటి అవసరం మారుతుంది. చాలా రోజులు నీరు నిలవడం లేదా పూర్తిగా ఎండిపోవడం రెండూ మొక్కలకు ఇబ్బందే. మీ రకానికి, సీజన్‌కు సరైన నీటి నిర్వహణ కోసం ANGRAU లేదా మీ KVK సలహా తీసుకోండి.",
+          "మీ పంటలో మరో సమస్య గురించి మాట్లాడాలంటే చెప్పండి."
+        ]
+      }
+    }
+  ]
+}
